@@ -51,7 +51,7 @@ spec:
           app:
             image:
               repository: docker.io/ghostfolio/ghostfolio
-              tag: 2.161.0@sha256:f4be7488fdaefd8270a48e3d8069510184f385044e20b5941d1226d9d96bdefe
+              tag: 3.109.0@sha256:e760ae17f055ccf09810a922edd6d82b0b9a33c0876b0010361c027846d1967e
 
             env:
               TZ: ${CLUSTER_TIMEZONE}
