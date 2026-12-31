@@ -5,7 +5,7 @@ kind: Dragonfly
 metadata:
   name: dragonfly
 spec:
-  image: ghcr.io/dragonflydb/dragonfly:v1.30.0@sha256:9e1cef2265638959a81e43a96913b01f0532ace8665f3684fe24036a425ce68e
+  image: ghcr.io/dragonflydb/dragonfly:v2.2.3@sha256:1f5c74618ca66f2ea4fe132ea3e4921ca704ac21b85f917cb5488924b948bafc
   replicas: 3 # set to the number of nodes in the cluster
   env:
     - name: MAX_MEMORY
