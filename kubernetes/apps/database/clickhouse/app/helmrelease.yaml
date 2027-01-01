@@ -40,7 +40,7 @@ spec:
           app:
             image:
               repository: clickhouse/clickhouse-server
-              tag: 25.3.2.39-alpine@sha256:fa5532568591e844a24fdeddc705ae7b6203f00afe286ce6c1fa9f3119d45ba7
+              tag: 26.12.14.7-alpine@sha256:6575c0193544a165418a0a8490658076720c35fd8b65afc48b3863868b5a56e5
               pullPolicy: IfNotPresent
 
             env:
